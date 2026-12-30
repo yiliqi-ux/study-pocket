@@ -6,18 +6,26 @@
 header{padding:6px 0;display:block}strong{font-size:17px}nav{margin-top:5px;display:grid;grid-template-columns:repeat(7,1fr);gap:1px}nav button{padding:0;font-size:14px;min-width:0}
 article,section{padding:17px}article{padding-bottom:32px}.hero{padding:21px}.ab{min-width:44px}.sheet{padding:7px}.paper .sheet{max-height:35dvh}.paper .scans{max-height:43dvh}.paper img{width:150%}.flex{gap:8px}.opt{font-size:16px}button{touch-action:manipulation}footer{padding-bottom:55px}
 }
+article.dm{max-width:750px;overflow-wrap:anywhere}.dm select{width:100%;margin-top:6px}.chips button{padding:6px 13px}
+.dm .stem,.whyD{white-space:pre-line;line-height:1.85;margin:14px 0;font-size:17px}.whyD{margin:8px 0 0;font-size:16px;color:#203932}
+.dm .answerD{display:flex;align-items:baseline;gap:10px;width:100%;font-size:16px;text-align:left;margin:10px 0;font-weight:400;line-height:1.6;min-height:52px;padding:12px}
+.answerD b{min-width:32px;white-space:nowrap}.dm button:disabled{opacity:1}.dm button.yesD,.dm button.goodnum{background:#e0f4e9;color:#065841;border-color:#24875e}
+.dm button.noD,.dm button.badnum{background:#fff1eb;color:#8e351f;border-color:#cf7a64}.dm button.pending{background:#fff5db;color:#694616}
+.dm details div{overflow:auto}.dm canvas{width:100%;cursor:zoom-in}.dm canvas.magnify{width:230%;cursor:zoom-out}
+.dm .line{margin:8px 0}#moveD{margin:17px 0}#nextD{min-width:46%}.practiceHead{margin-top:0;padding:14px 20px}.practiceHead h3{margin:0}.practiceHead .flex{margin:0}
+@media(max-width:550px){.practiceHead{padding:12px 14px}.practiceHead button{padding:7px 12px}.dm{padding:13px 15px}.dm .stem{line-height:1.75}.dm .line small{font-size:14px}.chips{gap:6px}.chips button{padding:5px 10px}.dm details{padding:11px}}
 </style>
-<header><strong><i>∿</i>马原冲刺 · 手机版</strong><nav></nav></header><main>正在载入题库…</main><footer><button onclick="preloadAll(this)">缓存全部试卷和重点（约 12 MB）</button><div id="notice"></div>电子科技大学 · 马克思主义基本原理　｜　进度只存在当前浏览器，和电脑分开记录。 <a href="#" onclick="source();return false">资料与说明</a></footer>
+<header><strong><i>∿</i>马原冲刺 · 手机版</strong><nav></nav></header><main>正在载入题库…</main><footer><button onclick="preloadAll(this)">缓存题库、试卷和重点（约 12 MB）</button><div id="notice"></div>电子科技大学 · 马克思主义基本原理　｜　进度只存在当前浏览器，和电脑分开记录。 <a href="#" onclick="source();return false">资料与说明</a></footer>
 <script>const [L,K,N,P,extra]=[[["劳动力商品的价值由什么决定？", "五 97–99 · 卷 p40 / 25、26 春回忆", "光电厂雇你调激光器，买的是你一段时间内的劳动能力。想让这种能力持续存在，你得生活，下一代得成长，调光的本事还得学。", "自己活 · 家人活 · 学技术", "劳动力价值由生产、发展、维持和延续劳动力所必需的生活资料的价值决定。/维持劳动者本人所必需的生活资料的价值。/维持劳动者家属所必需的生活资料的价值。/劳动者接受教育和训练所支出的费用。", "培训费属于劳动力的哪一面？", "使用价值", "价值", "1", "问维持能力花多少，答价值。问使用它能带来什么，答劳动能创造超过劳动力自身价值的新价值。"], ["商品为什么有两个因素？", "五 22–32 · 21 春 B / 22 秋回忆", "你做一片滤光片去卖。能滤掉杂光，说明它有用。能与别的商品按比例交换，背后是不同劳动可以按社会尺度比较。", "有用 · 有价值 · 靠交换", "商品是用来交换、能满足某种需要的劳动产品。/使用价值是物的有用性，是商品的自然属性，也是价值的物质承担者。/价值是凝结在商品中的无差别的一般人类劳动，体现社会关系。/两者统一于商品，又相互排斥。生产者必须让渡使用价值才能实现价值。", "自制自用的滤光片是商品吗？", "不是，缺少交换目的", "是，有用就行", "0", "有使用价值的东西未必有商品价值。交换价值是价值的表现形式。"], ["劳动的二重性是什么？", "五 21–32 · 卷 p32 / 25 春回忆", "同一次磨镜片，问你具体干了什么，就是研磨。抛开工种，只看体力和脑力耗费，就是抽象劳动。", "做什么 · 耗人力 · 同一次", "具体劳动是一定具体形式的劳动，创造使用价值，反映人与自然的关系。/抽象劳动是撇开具体形式的无差别的一般人类劳动，形成商品价值，体现社会关系。/二者是同一劳动过程不可分割的两个方面。劳动二重性决定商品二因素。", "先具体劳动，卖掉后才变成抽象劳动？", "对", "错", "1", "私人劳动能否得到社会承认要看交换。具体和抽象是看同一次劳动的两个角度。"], ["机器、工资和剩余价值怎么分？", "五 97–104 · 卷 p6 改编", "耗用材料和折旧 80 元，工资 20 元。工人当天创造新价值 50 元。产品价值是 130 元，其中补回工资后剩 30 元。", "旧的转移 · 新的分成 v 和 m", "不变资本 c 用于生产资料，耗用部分的价值转移到产品中。/可变资本 v 用于购买劳动力。活劳动创造新价值 v+m。/剩余价值 m 是雇佣工人创造的、超过劳动力价值且被资本家无偿占有的价值。/剩余价值率 m′=m÷v。利润率按 m÷预付总资本计算。", "上例的剩余价值率？", "150%", "60%", "0", "30÷20。60% 用错了分母。工资表现为劳动的价格，实质是劳动力的价值或价格。"], ["资本怎么转一圈？", "周转课件 2、19 · 卷 p25、42", "用钱买料、雇人，车间出货，卖掉收钱。一年卖好几批，机器却能用十年，每年只转移十分之一的价值。", "买 · 做 · 卖｜机器分次，材料一次", "产业资本经历购买、生产、售卖三个阶段，采取货币资本、生产资本、商品资本三种职能形式。/资本循环是生产过程和流通过程的统一。连续循环要求三种形式空间并存、时间继起。/按价值周转方式，厂房设备等属固定资本，原料和劳动力支出属流动资本。", "原料属于哪一组？", "固定资本和不变资本", "流动资本和不变资本", "1", "按是否增殖，原料归 c。按转移次数，原料一次用完，归流动。工资归流动资本中的 v。"], ["价格天天变，价值规律还成立吗？", "五 54–59 · 卷 p19、32 / 23 秋回忆", "你磨镜片用 8 小时，行业正常条件只用 2 小时。买家不会因为你慢就多付三倍。缺货时价格仍可能涨。", "社会计时 · 围绕波动 · 调节和刺激", "商品价值量由社会必要劳动时间决定，商品交换以价值量为基础，遵循等价交换原则。/供求影响价格，价格围绕价值自发波动是价值规律的表现形式。/价值规律自发调节生产资料和劳动力在各部门间的分配，刺激生产力发展，调节社会收入分配。", "全行业劳动生产率翻倍，其他条件不变，单位商品价值量？", "减半", "翻倍", "0", "同样时间做出两倍商品。若仅一家提速，社会必要劳动时间暂时不变。"], ["怎样辩证理解联系的条件性？", "二 108–114 · 26 春回忆", "光纤接好了，接收端却没信号。波长要匹配，损耗要够小。能换接收器、加放大器，但不能靠想象让它导通。", "看条件 · 改条件 · 有边界", "条件是同某一事物相联系、对其存在和发展发生作用的各种要素的总和。任何具体联系都是有条件的。/条件起支持或制约作用，条件本身也会变化。/人在尊重客观规律的基础上可以利用和创造条件。/一切以时间、地点和条件为转移，反对无视条件和消极等待。", "普遍联系意味着任意两物都直接相连？", "是", "否", "1", "世界是相互联系的整体。落实到两个事物，仍要找具体条件和中间环节。"], ["实践有哪三个基本特征？", "三 35–38 · 26 春回忆", "为测放大倍数，你接上电路，按规范用示波器读数。电路是真实的，测量有目的，仪器和规范来自前人的工作。", "真动手 · 有目的 · 靠社会", "实践是人类能动地改造世界的社会性的物质活动。/客观实在性。主体、客体、手段和结果都具有客观性。/自觉能动性。人有目的、有意识地活动。/社会历史性。实践在社会关系中进行，受历史条件制约并随之发展。", "一个人在实验室测量，有社会性吗？", "有", "没有", "0", "个人也使用社会积累的知识和工具。只在脑中设想实验属于认识活动。"], ["实践为什么决定认识？", "三 54–59 · 卷 p5、11 / 23 秋回忆", "接电路发现削顶，追查原因学了静态工作点，再调偏置解决问题，最后复测。四步分别回答知识从哪来、为何学、学来干吗、如何验。", "来源 · 动力 · 目的 · 标准", "实践是认识的来源，人通过实践接触和认识对象。/实践是认识发展的动力，不断提出新问题并提供新手段。/实践是认识的目的，认识最终服务于改造世界。/实践是检验认识真理性的唯一标准。", "实验迫使你改进理论，突出哪一点？", "目的", "动力", "1", "提出需要选动力，用于解决选目的。读书是获取知识的途径，间接经验最终也源于实践。"], ["为什么只有实践能检验真理？", "三 98–119 · 卷 p25、42", "两人各写了一个增益公式。推导看似都自洽。按预测搭电路，在适用条件内比较实测结果，才能判断公式能否反映对象。", "真理要符合 · 实践能对照", "真理是对客观事物及其规律的正确反映。检验真理就是检验主观同客观是否符合。/主观认识自身或客观事物单独都无法完成这种对照。/实践是主观见之于客观的物质活动，能把认识转化为现实结果，通过结果与预期的比较检验认识。", "逻辑上自洽就一定是真理？", "不一定", "一定", "0", "逻辑证明是重要手段，最终要接受实践检验。一次实验也受条件限制。"], ["感性认识和理性认识如何统一？", "三 77–84 · 卷 p39、43", "看到波形顶部变平，是感性认识。判断晶体管进入饱和区，是理性认识。懂电路后你又会特意观察失真的起点。", "看见 → 想透 → 带着理论再看", "感性认识把握现象和外部联系，包括感觉、知觉、表象。理性认识把握本质和规律，包括概念、判断、推理。/理性认识依赖感性认识。/感性认识有待于发展和深化为理性认识。/二者相互渗透、相互包含，统一于实践。", "“这是饱和失真”属于？", "感觉", "判断", "1", "看到平顶是现象，解释为什么平顶已经用到了判断。"], ["物质范畴有什么理论意义？", "二 41–46 · 卷 p19、24、32、42 / 25 春回忆", "没开探测器，光仍可传播。打开探测器，能认识它。光和电子很不同，都不依赖你怎么想而存在。人的社会生活也有客观基础。", "独立存在 · 可以认识 · 形式多变 · 自然社会", "物质是标志客观实在的哲学范畴。它不依赖于人的感觉而存在，能为人的感觉所反映。/坚持唯物主义一元论，与唯心主义和二元论划清界限。/坚持能动反映论和可知论，批判不可知论。/体现唯物论和辩证法的统一，克服形而上学唯物主义的缺陷。/体现唯物主义自然观和历史观的统一，为彻底的唯物主义奠定基础。", "物质的唯一特性是什么？", "客观实在性", "有静止质量", "0", "哲学找一切物质形态的共同属性。把它等同于某种粒子就混淆了层次。"], ["意识的能动作用有哪些？", "二 61–75 · 卷 p11 / 23 秋回忆", "先定目标，再设计新光路，照图搭台，失败后调整心态继续。光路从图纸变成实物，中间隔着动手实践。", "定计划 · 能创造 · 指实践 · 调身心", "意识具有目的性和计划性。/意识活动具有创造性。/意识能够指导实践，改造客观世界。/意识能够调控人的行为和生理活动。/发挥主观能动性必须以尊重客观规律为前提。", "正确意识就能直接改变客观对象？", "能", "不能", "1", "“直接”漏掉了实践。物质决定意识，意识通过实践反作用于物质。"], ["辩证否定为什么叫扬弃？", "二 172–175 · 卷 p39、43", "放大器第二版解决第一版的噪声问题。旧设计内部的矛盾推动改版，新版保留好用的偏置电路，重做布局。", "自己变 · 有发展 · 有联系 · 扬弃", "辩证否定是事物的自我否定，是内部矛盾运动的结果。/否定是发展的环节，使旧质向新质飞跃。/否定是联系的环节，新事物从旧事物中产生。/实质是扬弃，克服消极因素，保留积极因素。", "彻底砸掉旧设备就叫辩证否定？", "错", "对", "0", "只看到抛弃，忽略了继承。答文化题也可以用这个逻辑。"], ["主要矛盾和矛盾主要方面怎么分？", "二 147–156 · 23 秋回忆", "系统有散热、成本、带宽三个难题，先攻散热，叫抓主要矛盾。评价一个方案利大于弊，看的是同一矛盾哪边占主导。", "多件事抓重点 · 一件事看主流", "矛盾具有普遍性和特殊性，共性寓于个性之中，要具体问题具体分析。/复杂事物的主要矛盾对发展起决定作用，需集中力量解决并兼顾次要矛盾。/事物性质主要由主要矛盾的主要方面决定。/坚持两点论和重点论的统一。", "材料问“当前首要任务”，选哪个？", "主要方面", "主要矛盾", "1", "任务、突破口看主要矛盾。主流、性质看主要方面。双方在一定条件下可以转化。"], ["量变如何引起质变？", "二 162–169 · 学长重点", "固定条件下给激光二极管增大电流，越过阈值后出现激光振荡。阈值提醒你看清变化有没有越过界限。", "积累 · 突破 · 再积累", "量变是数量增减和次序变动，质变是根本性质的变化。/量变是质变的必要准备，质变是量变的必然结果。量变达到一定程度才引起质变。/质变为新量变开辟道路。二者相互渗透。/重视积累，抓住时机促成飞跃，需要保持原有性质时坚持适度。", "任何质变都是发展吗？", "不是", "是", "0", "发展是前进上升的运动，质变也可能导致倒退。"], ["人民群众为什么创造历史？", "四 136–162 · 卷 p40 / 22 秋回忆", "实验室成果要靠工人量产，技术经验来自一线，制度改进也离不开参与者。题目问为什么就写贡献，问怎么做就写路线。", "物质 · 精神 · 变革｜为了 · 依靠 · 来 · 去", "人民群众是社会历史的主体，是历史的创造者。/人民群众是社会物质财富和精神财富的创造者，是社会变革的决定力量。/坚持群众路线，一切为了群众，一切依靠群众，从群众中来，到群众中去。", "肯定群众作用就要否认杰出人物的作用？", "是", "否", "1", "杰出人物能影响进程，但离不开群众实践和历史条件。"], ["文化如何影响社会？", "四 17 · 卷 p6 / 26 春回忆", "传统工艺进入工程课，工匠故事影响价值选择，团队有了共同追求，旧经验又启发新设计。", "指方向 · 给动力 · 聚人心 · 出智慧", "社会存在决定社会意识，社会意识具有相对独立性，能反作用于社会存在。/先进文化提供思想指引、精神动力、凝聚力量和智力支持，落后文化可能阻碍发展。/推动中华优秀传统文化创造性转化、创新性发展，使之服务现实实践。", "观念可能先于现实变化吗？", "可能", "不可能", "0", "社会意识与社会存在变化并非完全同步，还具有历史继承性。"], ["生产力和生产关系如何作用？", "四 21–26 · 学长重点", "工厂换了自动线，仍按手工件数计酬，工人不愿协同维护。设备、技能变了，组织和分配也要跟着调整。", "能怎么生产 · 人怎么合作", "生产力是人们改造自然的现实力量。生产关系是生产中形成的人与人之间的经济关系，核心是生产资料所有制。/生产力决定生产关系的性质和变化发展。/生产关系反作用于生产力，适合就促进，不适合就阻碍。/生产关系一定要适合生产力状况。", "按件计酬属于哪一边？", "生产力", "生产关系", "1", "分配关系属生产关系。法律、国家制度则属上层建筑，经济基础是一定社会占统治地位的生产关系的总和。"], ["科学技术怎样推动社会发展？", "四 95–110 · 卷 p5 / 23 秋回忆", "光纤改变通信行业，也让远程上课成为日常，还改变了人们理解空间距离的方式。", "生产 · 生活 · 思维 · 风险", "科学技术是推动经济和社会发展的强大杠杆。/深刻改变生产方式，包括生产力要素、生产组织和产业结构。/改变生活方式，促进思维方式变革。/作用受社会条件制约，要合理运用，防范负面影响。", "科技进步一定自动造福所有人？", "否", "是", "0", "技术如何使用受社会制度、利益关系和治理方式影响。"], ["马克思主义的鲜明特征有哪些？", "一 55–60 · 22、23 秋回忆相关", "把它拆成五问。规律讲得准吗？站在谁一边？能用于行动吗？会随时代发展吗？是否要求改变旧世界？", "科学 · 人民 · 实践 · 发展 · 革命", "科学性揭示客观规律，人民性体现人民至上，实践性强调改造世界。/发展性强调与时俱进，革命性体现批判和变革精神。/概括为科学性与革命性的统一。", "使社会主义从空想走向科学的两大发现？", "辩证法与唯物论", "唯物史观与剩余价值学说", "1", "区分两大发现与三个组成部分。后者是马克思主义哲学、政治经济学和科学社会主义。"]], [["A", "B", "D", "C", "A", "B", "D", "A", "B", "D", "C", "B", "C", "A", "B", "B", "C", "A", "C", "D", "B", "D", "D", "D", "C", "B", "B", "D", "A", "A", "D", "C", "D", "B", "C", "A", "D", "B", "C", "C", "A", "A", "C", "D", "B", "A", "A", "D", "A", "C"], ["B", "A", "D", "D", "A", "A", "B", "B", "C", "A", "C", "C", "B", "C", "D", "C", "C", "C", "A", "B", "C", "B", "B", "A", "B", "A", "D", "D", "D", "A", "C", "A", "A", "B", "A", "ABCD", "ABC", "ABC", "AB", "ABC", "A", "B", "A", "A", "B", "A", "B", "A", "B", "B"], ["B", "C", "B", "C", "C", "C", "D", "A", "A", "B", "A", "D", "B", "B", "C", "B", "B", "C", "C", "C", "B", "C", "D", "C", "D", "D", "C", "B", "B", "B", "C", "B", "C", "B", "D", "D", "D", "B", "C", "A", "A", "B", "B", "B", "B", "A", "B", "A", "B", "B"], ["B", "A", "C", "D", "A", "A", "A", "C", "C", "D", "B", "D", "B", "B", "C", "B", "A", "D", "C", "C", "B", "B", "D", "A", "C", "B", "A", "B", "B", "B", "C", "A", "A", "C", "B", "C", "B", "A", "D", "D", "B", "A", "B", "A", "B", "B", "A", "B", "B", "B"], [], ["A", "C", "B", "D", "A", "D", "D", "A", "B", "A", "D", "A", "B", "A", "B", "C", "D", "D", "A", "C", "D", "B", "C", "C", "A", "C", "C", "D", "B", "B", "B", "A", "D", "B", "A", "C", "B", "A", "A", "A", "A", "A", "B", "A", "B", "A", "B", "B", "B", "B"]], [], ["page1.jpg.bin", "page2.jpg.bin", "page3.jpg.bin", "page4.jpg.bin", "page5.jpg.bin", "page6.jpg.bin", "page7.jpg.bin", "page8.jpg.bin", "page9.jpg.bin", "page10.jpg.bin", "page11.jpg.bin", "page12.jpg.bin", "page13.jpg.bin", "page14.jpg.bin", "page15.jpg.bin", "page16.jpg.bin", "page17.jpg.bin", "page18.jpg.bin", "page19.jpg.bin", "page20.jpg.bin", "page21.jpg.bin", "page22.jpg.bin", "page23.jpg.bin", "page24.jpg.bin", "page25.jpg.bin", "page26.jpg.bin", "page27.jpg.bin", "page28.jpg.bin", "page29.jpg.bin", "page30.jpg.bin", "page31.jpg.bin", "page32.jpg.bin", "page33.jpg.bin", "page34.jpg.bin", "page35.jpg.bin", "page36.jpg.bin", "page37.jpg.bin", "page38.jpg.bin", "page39.jpg.bin", "page40.jpg.bin", "page41.jpg.bin", "page42.jpg.bin", "page43.jpg.bin", "page44.jpg.bin", "page45.jpg.bin", "page46.jpg.bin", "page47.jpg.bin", "page48.jpg.bin", "page49.jpg.bin"], [["“存在即被感知”属于？", "主观唯心主义", "客观唯心主义", "0", "把存在归结为人的感觉。若归结为独立的绝对精神，才是客观唯心主义。"], ["“人不能两次踏进同一条河流”突出什么？", "相对静止不存在", "绝对运动", "1", "河水不断流动。说一次都不能踏入才割裂了运动与静止。"], ["“坐地日行八万里”体现什么？", "运动与静止统一", "只有静止", "0", "相对地面静止，随地球自转而运动。参照关系不同。"], ["“纸上得来终觉浅”侧重什么？", "读书得不到知识", "实践是认识的基础", "1", "强调亲身实践，并未否定间接经验。"], ["“从来系日乏长绳，水去云回恨不胜”体现时间的？", "一维性", "可逆性", "0", "时间一去不复返。"], ["“白马非马”的错误在于？", "割裂个性和共性", "否认个性", "0", "白马有特殊性，也具有马的共性。"], ["“塞翁失马，焉知非福”体现什么？", "祸福无条件转化", "矛盾双方在一定条件下转化", "1", "先看条件，不能把可能性写成必然性。"], ["哲学基本问题的第一方面是什么？", "思维和存在何者第一性", "二者有无同一性", "0", "第一方面区分唯物和唯心，第二方面区分可知和不可知。"], ["唯物辩证法的实质和核心？", "否定之否定规律", "对立统一规律", "1", "对立统一揭示动力，质量互变揭示形式和状态，否定之否定揭示方向和道路。"], ["真理的绝对性和相对性属于？", "同一真理的两个方面", "两种独立真理", "0", "客观内容有确定性，认识的范围和深度又受条件限制。"], ["私有制商品经济的基本矛盾？", "私人劳动与社会劳动", "生产社会化和资本主义私人占有", "0", "后者是资本主义基本矛盾。读清题目限定词。"], ["延长工作日，必要劳动时间不变，生产什么？", "相对剩余价值", "绝对剩余价值", "1", "相对剩余价值靠提高社会劳动生产率缩短必要劳动时间，工作日长度不变。"], ["部门之间竞争形成什么？", "平均利润率", "个别价值", "0", "资本跨部门流动推动利润率平均化。部门内部竞争形成社会价值。"], ["工人创造的新价值是？", "c+v+m", "v+m", "1", "c 的耗费部分转移旧价值，劳动新创造 v+m。"], ["新世界观的天才萌芽见于？", "《关于费尔巴哈的提纲》", "《共产党宣言》", "0", "《共产党宣言》的发表标志马克思主义公开问世。"], ["生产力发展水平的重要客观尺度？", "分配制度", "生产工具", "1", "看用什么工具生产。分配制度属于生产关系。"], ["社会发展的根本动力？", "社会基本矛盾", "阶级斗争在所有社会都存在", "0", "生产力与生产关系、经济基础与上层建筑的矛盾。阶级斗争是阶级社会发展的直接动力。"], ["根据设计图做出实物属于？", "客体主体化", "主体客体化", "1", "人的能力转化为现实对象。反过来，把对象的属性转化为人的知识能力是客体主体化。"], ["资本主义经济危机中的过剩指什么？", "相对于有支付能力的需求过剩", "超过所有人的实际需要", "0", "人可能需要商品却无力购买。根源在资本主义基本矛盾。"], ["唯物史观认为社会存在中起决定作用的是？", "人口因素", "物质生产方式", "1", "自然地理环境和人口是条件，生产方式是生产力与生产关系的统一。"]]];
 const $=q=>document.querySelector(q),A=$('main'),B=(t,f,c='',id='')=>`<button class="${c}" id="${id}" onclick="${f}">${t}</button>`,go=(t,f,id)=>B(t,f,'primary',id),row=(t,f,d='查看')=>B(`<span>${t}</span><span>${d}</span>`,f,'row'),list=a=>'<ol>'+a.split('/').map(t=>'<li>'+t+'</li>').join('')+'</ol>',det=(a,b)=>`<details><summary>${a}</summary><div>${b}</div></details>`,key='uestc-my-31',Q=L.map(x=>x.slice(5)).concat(extra),names=['18 秋','19 春','19 秋','20 春','20 秋','21 春'],starts=[1,7,13,21,26,34,41]
 let s={done:{},bad:{},miss:{},answered:{},papers:[{},{},{},{},{},{}],draft:{},math:{},essay:{},fast:false},pi=5
 try{Object.assign(s,JSON.parse(localStorage.getItem(key)||'{}'))}catch{}
 function save(){try{localStorage.setItem(key,JSON.stringify(s))}catch{$('#notice').textContent='当前浏览器无法保存，请在普通窗口打开。'}}
-function page(x,n=0){$('nav').innerHTML=['路线','快测','计算','材料','原卷','重练','查重点'].map((a,i)=>B(a,['home()','quiz()','calc(0)','essay(0)','paper(pi)','review()','bank()'][i],n===i?'on':'')).join('');A.innerHTML=x;window.scrollTo(0,0);save()}
+function page(x,n=0){$('nav').innerHTML=['路线','快测','计算','材料','真题','重练','查重点'].map((a,i)=>B(a,['home()','quiz()','calc(0)','essay(0)','openPractice()','review()','bank()'][i],n===i?'on':'')).join('');A.innerHTML=x;window.scrollTo(0,0);save()}
 const ids=o=>Object.keys(o).map(Number),all=L.map((_,i)=>i),short=[0,2,4,6,7,8,11,17],seq=()=>s.fast?short:all,fmt=i=>String(i+1).padStart(2,'0')
 function home(){
 let a=seq(),k=a.filter(i=>!s.done[i]),i=k[0],due=a.find(j=>s.done[j]&&Date.now()-s.done[j]>18*3600000),math=a.slice(0,s.fast?3:5).every(j=>s.done[j])&&!s.math[0],t=math?'拆解 26 春资本周转题':due!=null?'隔天回忆 · '+L[due][0]:i!=null?L[i][0]:ids(s.bad).length?'再试一次没说全的题':!s.essay[0]?'写一段传统文化材料题':'用 21 春 A 卷检验自己',f=math?'calc(0)':due!=null?'rec('+due+')':i!=null?'lesson('+i+')':ids(s.bad).length?'review()':!s.essay[0]?'essay(0)':'paper(5)'
-page(`<div class="hero"><svg viewBox="0 0 320 220" fill="none" aria-hidden="true"><defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#78b49a" opacity=".28"/></pattern></defs><rect width="320" height="220" fill="url(#g)"/><path d="M0 110H320M160 0V220" stroke="#8bbcab" opacity=".5"/><path d="M0 110Q80 105 160 110T320 110 M0 42H144L300 158M0 178H144L300 62" stroke="#d8fa88" stroke-width="2"/><path d="M144 18Q104 110 144 202Q184 110 144 18Z" fill="#87cfc3" fill-opacity=".4" stroke="#9be3cc"/><circle cx="235" cy="110" r="6" fill="#e5ffb2"/><text x="246" y="137" fill="#cae4d9" font-size="13">F</text></svg><div><small>下一步　 /　${a.length-k.length} 课已尝试 · ${ids(s.bad).length} 课待重练</small><h1>${t}</h1><p>${math?'从 1000 万预付资本算到工人人数和年产量。':due!=null?'先不看提示，看看昨天的内容还能说出几条。':'每课约 4 分钟。看例子，做一道选择，再关掉答案讲一遍。'}</p>${go(!ids(s.done).length?'开始第一课':'继续复习',f,'start')}</div></div>
+page(`<section class="line practiceHead"><div><h3>真题逐题刷</h3><small>已练 ${Object.keys(deck.done).length} / 473　·　每题都有解析</small></div><div class="flex">${go(deck.session?'继续刷题':'开始刷题',deck.session?"openPractice('resume')":"openPractice()",'enterD')}${B('错题本 '+wrongIDs().length,"openPractice('wrong')")}${B('选卷','openPractice()')}</div></section><div class="hero"><svg viewBox="0 0 320 220" fill="none" aria-hidden="true"><defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#78b49a" opacity=".28"/></pattern></defs><rect width="320" height="220" fill="url(#g)"/><path d="M0 110H320M160 0V220" stroke="#8bbcab" opacity=".5"/><path d="M0 110Q80 105 160 110T320 110 M0 42H144L300 158M0 178H144L300 62" stroke="#d8fa88" stroke-width="2"/><path d="M144 18Q104 110 144 202Q184 110 144 18Z" fill="#87cfc3" fill-opacity=".4" stroke="#9be3cc"/><circle cx="235" cy="110" r="6" fill="#e5ffb2"/><text x="246" y="137" fill="#cae4d9" font-size="13">F</text></svg><div><small>下一步　 /　${a.length-k.length} 课已尝试 · ${ids(s.bad).length} 课待重练</small><h1>${t}</h1><p>${math?'从 1000 万预付资本算到工人人数和年产量。':due!=null?'先不看提示，看看昨天的内容还能说出几条。':'每课约 4 分钟。看例子，做一道选择，再关掉答案讲一遍。'}</p>${go(!ids(s.done).length?'开始第一课':'继续复习',f,'start')}</div></div>
 <div class="grid"><section><div class="line"><h2>${s.fast?'只剩一晚 · 8 课':'三天复习顺序'}</h2>${B(s.fast?'恢复三天路线':'只剩一晚？','s.fast=!s.fast;home()')}</div><progress value="${a.length-k.length}" max="${a.length}"></progress>
 ${['先算清工厂的账','用实验理解哲学','练材料，再做一套卷'].map((t,j)=>{let z=a.filter(i=>i<6?j===0:i<13?j===1:j===2);return `<details ${z.includes(i)?'open':''}><summary>${s.fast?'第 '+(j+1)+' 组':'第 '+(j+1)+' 天'}　${t}　${z.filter(v=>s.done[v]).length}/${z.length}</summary>${z.map(v=>row(fmt(v)+'　'+L[v][0],'lesson('+v+')',s.bad[v]?'再练':s.done[v]?'✓':'学习')).join('')}${[row('加练 · 26 春计算','calc(0)'),row('加练 · 易错选择','quiz()'),row('加练 · 文化材料','essay(0)')][j]}</details>`}).join('')}</section>
 <div><section><h2>今天怎么学</h2><p>${s.fast?'先做路线里的 8 课和 26 春计算，约 50 分钟。再练文化材料、快测各 10 分钟。最后只看错题。':'第 1 天约 45 分钟，学完前五课立刻算周转。第 2 天约 50 分钟，先背昨天漏的，再学哲学。第 3 天留约 3 小时，含整卷限时 120 分钟。'}</p>${row('按 26 春回忆练大题','mock(0)','约 35 分钟')+row('重练薄弱点','review()')+row('练古文和易混概念','quiz()')+row('做 21 春 A 卷','paper(5)')}</section><section><h3>进考场前 10 分钟</h3>先回忆每题的关键词。卡住再展开看。${row('打开速记页','quick()')}</section></div></div>`)}
@@ -32,7 +40,7 @@ let queue=[],step=0,hits=0
 function quiz(q){queue=q||Q.map((_,i)=>i).sort(()=>Math.random()-.5).sort((a,b)=>(!!s.answered[a])-(!!s.answered[b])).slice(0,10);step=hits=0;ask()}
 function ask(){let i=queue[step];if(i==null)return page('<article><h1>本轮答对 '+hits+' / '+queue.length+'</h1>'+go('重练错题','review()')+' '+B('再来十题','quiz()')+'</article>',1)
 page(`<article><small>自测改编　/　${step+1} · ${queue.length}</small><h2>${Q[i][0]}</h2>${opts(i)}<div id="fb"></div><div id="more" hidden>${go('下一题','hits+=s.miss['+i+']?0:1;step++;ask()')}</div></article>`,1)}
-function review(){let x=ids(s.bad),y=ids(s.miss),z=ids(s.math).filter(i=>!s.math[i]);page(`<article><h2>重练薄弱点</h2>${x.map(i=>row(L[i][0],'rec('+i+')','复述')).join('')}${z.map(i=>row(C[i][0],'calc('+i+')','重算')).join('')}${y.length?go('重做 '+y.length+' 道错题','quiz(ids(s.miss))'):''}${!x.length&&!y.length&&!z.length?'目前没有待重练的小课和计算。试试闭卷快测。 '+B('开始快测','quiz()'):''}<hr><h3>原卷错题</h3>${names.map((n,i)=>{let w=wrong(i);return w.length?row(n+' · 第 '+w.join('、')+' 题','paper('+i+',true)','重做'):''}).join('')||'已交卷的错题会出现在这里。'}</article>`,5)}
+function review(){let x=ids(s.bad),y=ids(s.miss),z=ids(s.math).filter(i=>!s.math[i]);page(`<article><h2>重练薄弱点</h2>${go('真题错题本 · '+wrongIDs().length,"openPractice('wrong')")}<hr><h3>小课和快测</h3>${x.map(i=>row(L[i][0],'rec('+i+')','复述')).join('')}${z.map(i=>row(C[i][0],'calc('+i+')','重算')).join('')}${y.length?go('重做 '+y.length+' 道错题','quiz(ids(s.miss))'):''}${!x.length&&!y.length&&!z.length?'目前没有待重练的小课和计算。试试闭卷快测。 '+B('开始快测','quiz()'):''}<hr><h3>原卷错题</h3>${names.map((n,i)=>{let w=wrong(i);return w.length?row(n+' · 第 '+w.join('、')+' 题','paper('+i+',true)','重做'):''}).join('')||'已交卷的错题会出现在这里。'}</article>`,5)}
 const C=[
 ['26 春 · 从工资算到年产量','回忆版改编｜预付 1000 万元，c:v 为 4:1。固定资本占 c 的 75%，用 10 年。流动资本每 4 个月周转一次，工人月薪 5000 元，每轮 m′=100%。每件按 100 元计。假设均匀折旧、产销一致、个别价值等于社会价值。','把总钱数分成 5 份，4 份买生产资料，1 份付这一轮工资。再把机器单独拿出，剩下的钱每 4 个月用一次。',['不变资本 c（万）',800,'1000 × 4/5'],['可变资本 v（万）',200,'1000 ÷ 5，覆盖四个月工资'],['固定资本（万）',600,'800 × 75%，只从 c 取'],['流动资本（万）',400,'原料 200 + 工资 200'],['流动资本年周转次数',3,'12 ÷ 4'],['① 工人人数',100,'200 × 10000 ÷ (4 × 5000)，别漏掉万元换算'],['年折旧（万）',60,'600 ÷ 10'],['全年产品价值（万）',1860,'60 + (原料 200 + 工资 200 + 剩余价值 200) × 3'],['② 年产量（件）',186000,'1860 × 10000 ÷ 100'],['③ 预付资本年总周转次数',1.26,'(60 + 400 × 3) ÷ 1000，分子不计剩余价值']],
 ['19 秋 · 三种固定资本','原卷 p18 第 38 题｜厂房 300 万用 20 年，机器 600 万用 10 年，工具 100 万用 4 年。流动资本 500 万每年周转 3.4 次。','先把每种设备一年转移多少钱加起来。',['固定资本年周转额（万）',100,'300÷20 + 600÷10 + 100÷4'],['流动资本年周转额（万）',1700,'500 × 3.4'],['预付资本年总周转次数',1.2,'1800 ÷ (1000 + 500)']],
@@ -48,21 +56,21 @@ const E=[
 ['为何始终坚持群众路线？','21 春 A 卷 p40 缩写','材料强调密切联系人民、一切从人民利益出发，让改革发展成果更多更公平惠及全体人民。先写工作路线和内容，再回答依据。','先写四句路线，再写三项贡献，最后回到成果共享。','材料体现群众路线，即一切为了群众，一切依靠群众，从群众中来，到群众中去。/人民群众是历史的创造者，是物质财富和精神财富的创造者，是社会变革的决定力量。/改革要听取群众意见，依靠人民实践检验和完善政策，把人民利益作为出发点和落脚点，使发展成果由人民共享。']]
 function essay(i){let [t,r,d,h,a]=E[i];page(`<article><small>材料写作 / ${r} · 自拟参考</small><div class="flex">${E.map((x,j)=>B(x[1].split(' ')[0]+[' 文化',' 教育',' 生态',' 群众'][j],'essay('+j+')',i===j?'on':'')).join('')}</div><h2>${t}</h2><div class="tip">${d}</div><p>先圈动作，再写“原理 → 材料证据 → 具体做法”。每段只讲一个原理。</p><textarea placeholder="试写第一段，草稿自动保存" oninput="s.draft[${i}]=this.value;save()"></textarea>${det('看提示',h)}${det('写完再看 · 逐段对照',list(a)+'<p>检查每段能否指出一个原理、一个材料细节，以及二者的关系。缺哪项就补哪项。</p>'+go('已核对，回路线','s.essay['+i+']=1;home()'))}</article>`,3);$('textarea').value=s.draft[i]||''}
 
-const disputes=[{}, {3:'C',10:'D',16:'D',29:'C'}, {},{28:'C',30:'CD',44:'B'},{},{24:'D'}]
+const disputes=[{41:'选项存疑',47:'B'}, {3:'C',10:'D',16:'D',29:'C'}, {},{28:'C',30:'CD',44:'B'},{},{7:'A',18:'多项可辩',24:'D',34:'因果表述存疑',39:'C'}]
 function scan(n){return `<img loading="lazy" alt="扫描页 ${n}" id="p${n}" data-p="${P[n-1]}" width="720" height="1018" style="object-fit:contain; height:auto;aspect-ratio:720/1018" onclick="this.style.width=this.style.width?'':(innerWidth<780?'280%':'155%')">`}
 function wrong(i){let a=s.papers[i];return (a.report||[]).filter(n=>!disputes[i][n])}
 function paper(i,retry=false){pi=i;let a=s.papers[i],end=starts[i+1];let pages=Array.from({length:end-starts[i]},(_,j)=>starts[i]+j)
-page(`<div class="line"><h2>成电 A 卷 · ${names[i]}</h2><div class="flex">${names.map((n,j)=>B(n,'paper('+j+')',i===j?'on':'')).join('')}</div></div><small>点击卷面放大，再点还原。部分原件有笔迹或边缘缺字。${i===4?'这套缺配套答案，仅供阅读。':'判断 A 对 B 错。'+(i===1?'第 36–40 题多选。':'')+' 主观题自行核对。'}</small>
+page(`<div class="line">${go('逐题刷本卷','openPractice(pi)')}<h2>成电 A 卷 · ${names[i]}</h2><div class="flex">${names.map((n,j)=>B(n,'paper('+j+')',i===j?'on':'')).join('')}</div></div><small>点击卷面放大，再点还原。部分原件有笔迹或边缘缺字。${i===4?'这套缺配套答案，仅供阅读。':'判断 A 对 B 错。'+(i===1?'第 36–40 题多选。':'')+' 主观题自行核对。'}</small>
 <div class="flex">${pages.map(n=>B('p'+n,"$('#p"+n+"').scrollIntoView({block:'nearest'});$('.scans').scrollTop=$('#p"+n+"').offsetTop-$('.scans').offsetTop")).join('')}${i!==4?go('批改客观题','score()','score'):''}${B('网上补充卷','source()')}</div><div id="report"></div>
 <div class="paper"><div class="scans">${pages.map(scan).join('')}</div><div class="sheet">${i===4?'可重点做 p32 三道简答，对照下方讲解。':(retry?'只显示错题 '+B('全部','paper(pi)'):'')+K[i].map((v,j)=>retry&&!wrong(i).includes(j+1)?'':`<div id="a${j+1}"></div>`).join('')}</div></div>
 <section><h3>按题找讲解</h3>${[[8,19,3,17],[12,8,0,16],[11,16,5,4],[11,9,4],[11,2,5],[13,10,0,16]][i].map(j=>row(L[j][0],'rec('+j+')','自测')).join('')}${i===4?'':det('配套答案扫描页',scan(i<3?41:i===3?42:43))}</section>`,4)
 K[i].forEach((v,j)=>draw(j+1))}
 function draw(n){let e=$('#a'+n),v=s.papers[pi][n]||'';if(e)e.innerHTML='<b>'+n+'</b>'+(n>40&&pi!==0?['A','B']:['A','B','C','D']).map(c=>B(c,'fill('+n+',this.textContent)','ab '+(v.includes(c)?'on':''))).join('')+(n>40&&pi!==0?' 对 / 错':'')}
 function fill(n,c){let a=s.papers[pi],v=a[n]||'';a[n]=pi===1&&n>=36&&n<=40?(v.includes(c)?v.replace(c,''):[...v,c].sort().join('')):v===c?'':c;draw(n);$('#report').innerHTML='已修改，请重新批改。';save()}
-function score(){let i=pi,a=s.papers[i],d=disputes[i],hit=0,count=0,w=[],u=[];K[i].forEach((v,j)=>{let n=j+1;if(!a[n])return;count++;if(d[n])u.push(n+' 题 原表 '+v+' / 勘误 '+d[n]);else if(a[n]===v)hit++;else w.push(n)});a.report=w;save();$('#report').innerHTML=`<div class="tip">已答 ${count}/50　可判 ${count-u.length} 题，正确 ${hit} 题。${w.length?det('错题 '+w.length+' 道 · 查看答案',w.map(n=>n+' 题 '+a[n]+' → '+K[i][n-1]).join('　')):''}${u.length?'<div class="note">争议题不计分。'+u.join('　')+'</div>':''}</div>`}
+function score(){let i=pi,a=s.papers[i],d=disputes[i],hit=0,count=0,w=[],u=[];K[i].forEach((v,j)=>{let n=j+1;if(!a[n])return;count++;if(d[n])u.push(n+' 题 原表 '+v+' / 复核 '+d[n]);else if(a[n]===v)hit++;else w.push(n)});a.report=w;w.forEach(n=>{let id=i+'-'+(n-1);if(deck.errors[id]?.val!==a[n])addWrong(id,a[n])});save();$('#report').innerHTML=`<div class="tip">已答 ${count}/50　可判 ${count-u.length} 题，正确 ${hit} 题。${w.length?det('错题 '+w.length+' 道 · 查看答案',w.map(n=>n+' 题 '+a[n]+' → '+K[i][n-1]).join('　')):''}${u.length?'<div class="note">争议题不计分。'+u.join('　')+'</div>':''}</div>`}
 async function bank(){if(!N.length){try{N.push(...JSON.parse(new TextDecoder().decode(await unlock("notes.bin"))))}catch{alert("资料未加载，请用完整链接重新打开并检查网络。");return}}page(`<article><h2>学长重点 · 54 题</h2><p>按原文提取，保留原有表述。主线已重写易混点，复习先走主线。</p><input style="width:100%" placeholder="搜标题或正文，如 价值规律" oninput="filterN(this.value)"><div id="notes"></div></article>`,6);filterN('')}
 function filterN(t){$('#notes').innerHTML=N.map(([h,a],j)=>[h,...a].join('').includes(t.trim())?det((j+1)+'　'+h,'<p>'+a.join('<br>')+'</p>'):'').join('')||'没找到，试试缩短关键词。'}
-function source(){page(`<article><h2>原始资料与使用说明</h2><p>先学 21 课，按需查 54 道学长重点。专题后的数字是 PPT 页码，卷 p 指合订 PDF 页码。小测为改编练习，简答、材料按要点自评。时间安排是建议，本学期范围以教师通知为准。</p><h3>校内原卷</h3><p>原卷页内嵌自本地 2018 秋至 2021 春 A 卷。按合订本末尾答案批改，20 秋无对应答案。另有学生整理的勘误，涉及 19 春 3、10、16、29，20 春 28、30、44，21 春 24，均排除计分。原卷中也可能有其他错误。</p><h3>网上补充</h3><p><a href="https://github.com/Xovee/uestc-course/tree/main/课程目录/马克思主义基本原理概论/历年试题" target="_blank">电子科技大学课程资料共享平台 · 历年试题</a>　电脑端另有本地副本</p><p>2020 秋 B、2021 春 B、2021 秋 A 及相关答案见副本。2022 秋至 2023 秋、2025 春、2026 春为学生回忆，不能据此断定今年题型。2025 春与 2026 春都回忆到劳动力价值，故列作第一课。回忆版中的计算按题设复算。</p><h3>课件与重点</h3><p>五个专题的部分图片未通过文件校验，课程按可读的幻灯片文字、周转课件及重点整理。学长重点为原文索引，可能存在断行或疏漏。</p>${go('回路线','home()')}</article>`)}
+function source(){page(`<article><h2>原始资料与使用说明</h2><p>先学 21 课，按需查 54 道学长重点。专题后的数字是 PPT 页码，卷 p 指合订 PDF 页码。小测为改编练习，简答、材料按要点自评。时间安排是建议，本学期范围以教师通知为准。</p><h3>校内原卷</h3><p>原卷页内嵌自本地 2018 秋至 2021 春 A 卷。按合订本末尾答案批改，20 秋无对应答案，逐题模式提供推导参考。另有学生整理的勘误，涉及 19 春 3、10、16、29，20 春 28、30、44，21 春 24，均排除计分。另对有歧义或计算口径不同的题单独标注。原卷中也可能有其他错误。</p><h3>网上补充</h3><p><a href="https://github.com/Xovee/uestc-course/tree/main/课程目录/马克思主义基本原理概论/历年试题" target="_blank">电子科技大学课程资料共享平台 · 历年试题</a>　电脑端另有本地副本</p><p>2020 秋 B、2021 春 B、2021 秋 A 及相关答案见副本。2022 秋至 2023 秋、2025 春、2026 春为学生回忆，不能据此断定今年题型。2025 春与 2026 春都回忆到劳动力价值，故列作第一课。回忆版中的计算按题设复算。</p><h3>课件与重点</h3><p>五个专题的部分图片未通过文件校验，课程按可读的幻灯片文字、周转课件及重点整理。学长重点为原文索引，可能存在断行或疏漏。</p>${go('回路线','home()')}</article>`)}
 function mock(i){
 let a=i?[11,2,0]:[6,7,0],j=i?1:0
 page(`<article><small>闭卷练习 · 学生回忆主题改编</small><div class="flex">${B('2026 春','mock(0)',i?'':'on')+B('2025 春','mock(1)',i?'on':'')}</div><h2>用 35 分钟试写四道题</h2><p>先拿纸写完，再展开对照。每题简答约 7 分钟，材料留 14 分钟。计时自行掌握。</p>${a.map((v,k)=>'<h3>'+(k+1)+'. '+L[v][0]+'</h3>'+det('核对简答',list(L[v][4])+B('这题没背全','s.bad['+v+']=1;save();this.textContent=&quot;已加入重练&quot;'))).join('')}<h3>4. ${E[j][0]}</h3><p>${E[j][2]}</p>${det('核对材料',list(E[j][4]))}<div class="flex">${go('重练漏掉的题','review()')+B('回路线','home()')}</div></article>`)}
@@ -88,9 +96,166 @@ try{
 if(!access||!navigator.serviceWorker)throw Error()
 const reg=await navigator.serviceWorker.ready, cache=await caches.open('study-pocket-v1')
 let n=0
-const files=['notes.bin',...P]
-async function next(){while(files.length){const f=files.shift();if(!await cache.match(f))await cache.add(f);btn.textContent='已缓存 '+(++n)+' / 50'}}
+const files=['practice-v1.bin','notes.bin',...P]
+async function next(){while(files.length){const f=files.shift();if(!await cache.match(f))await cache.add(f);btn.textContent='已缓存 '+(++n)+' / 51'}}
 await Promise.all([next(),next(),next()])
 btn.textContent='全部缓存完成，可离线打开'
 }catch{btn.textContent='请用完整链接和系统浏览器打开，联网重试';btn.disabled=false}}
+const years=['2018 秋 A','2019 春 A','2019 秋 A','2020 春 A','2020 秋 A','2021 春 A','2020 秋 B','2021 春 B','2021 秋 A','2022 秋','2023 春','2023 秋','2025 春','2026 春']
+const deck=s.drill??={done:{},errors:{},flags:{},drafts:{},paper:-1,mode:0,session:null,history:{}}
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+const dbutton=(label,code,cls='',id='')=>B(label,code,cls,id)
+let db,flat,lookup,dcur,choice='',locked=false,loadingDB
+const wrongIDs=()=>Object.keys(deck.errors)
+function addWrong(id,val){
+ let last=deck.history[id]||0
+ deck.history[id]=last+1
+ deck.errors[id]={val,time:Date.now()}
+}
+function openPractice(action='menu'){
+ if(db)return enterPractice(action)
+ page('<article id="drillLoading">正在打开逐题题库…</article>',4)
+ if(!loadingDB)loadingDB=unlock('practice-v1.bin').then(buffer=>{
+ db=JSON.parse(new TextDecoder().decode(buffer));flat=db.flat();lookup=Object.fromEntries(flat.map(x=>[x.id,x]))
+ if(!deck.imported){
+ s.papers.forEach((p,i)=>(p.report||[]).forEach(n=>{const a=db[i][n-1];if(a&&!a.dispute&&!deck.done[a.id]&&p[n]&&p[n]!==a.k)addWrong(a.id,p[n])}))
+ deck.imported=true;save()
+ }
+ }).catch(()=>{loadingDB=null;throw Error()})
+ loadingDB.then(()=>{if($('#drillLoading'))enterPractice(action)}).catch(()=>{if($('#drillLoading'))page('<article><h2>暂时未能读取题库</h2>请使用发给你的完整链接，保留 # 后的内容。首次使用请联网。<p></p>'+go('重新加载','openPractice()')+'</article>',4)})
+}
+function enterPractice(action){
+ if(action==='wrong'){deck.paper=-1;deck.mode=1}
+ if(action==='resume'&&deck.session)return drillQuestion()
+ if(action==='ten'){deck.paper=-1;deck.mode=0;return beginDrill('mix')}
+ if(typeof action==='number'){deck.paper=action;deck.mode=0}
+ drillMenu()
+}
+const modes=['全部','错题','未做','计算','判断','多选','简答','材料','收藏','争议']
+function isCalc(a){return /[0-9](万|年内|小时|万元|件|%|:)|剩余价值率是|使用年限/.test(a.t)&&/资本|利润|周转|剩余劳动|剩余价值|工资|折旧/.test(a.t)&&a.kind!=='判断'}
+function selectedQuestions(){
+ const base=deck.paper===-1?flat:db[deck.paper],m=deck.mode
+ return base.filter(a=>[true,!!deck.errors[a.id],!deck.done[a.id],isCalc(a),a.kind==='判断',a.kind==='多选',a.kind==='简答',a.kind==='材料',deck.flags[a.id],a.dispute][m])
+}
+function label(a){let [i,j]=a.id.split('-').map(Number);return years[i]+(i>8?' 回忆改编':'')+' · '+(j+1)+' / '+db[i].length}
+function drillMenu(){
+ const items=selectedQuestions(),n=wrongIDs().length,run=deck.session
+ let p=deck.paper
+ page(`<article class="dm"><div class="line"><h2>真题逐题刷</h2>${B('整卷查看','paper(pi)')}</div>
+ <p class="muted">9 套试卷 · 388 道客观题 · 36 道主观题<br>另有 49 道回忆版练习。选项已转成文字，题号按练习顺序排列。</p>
+ ${run?`<div class="tip"><small>上次练到　${label(lookup[run.ids[run.pos]])}</small><div>${go('接着刷','drillQuestion()','resumeD')}　${run.pos+1} / ${run.ids.length}</div></div>`:''}
+ <div class="flex">${go('随机 10 道客观题',"openPractice('ten')",'tenD')}${B('重练错题 · '+n,"openPractice('wrong')",'','wrongD')}</div>
+ <label>选择试卷<select id="dYear" onchange="deck.paper=+this.value;drillMenu()"><option value="-1">所有年份</option>${[8,5,4,3,2,1,0,7,6,13,12,11,10,9].map(i=>`<option value="${i}" ${i===p?'selected':''}>${years[i]} ${i>8?'· 回忆改编':''}　${db[i].length} 题</option>`).join('')}</select></label>
+ <div class="flex chips">${modes.map((v,i)=>B(v,'deck.mode='+i+';drillMenu()',i===deck.mode?'on':'')).join('')}</div>
+ <div class="line"><b>${modes[deck.mode]} · ${items.length} 题</b><small>已练 ${items.filter(a=>deck.done[a.id]).length}　待重练 ${items.filter(a=>deck.errors[a.id]).length}</small></div>
+ ${items.length?`<div class="flex">${go(deck.mode===1?'开始纠错':'按顺序刷',"beginDrill('seq')",'seqD')}${B('打乱本组',"beginDrill('shuffle')")}</div><details><summary>按题号跳转</summary><div class="flex">${items.map((a,i)=>B((p<0?years[+a.id.split('-')[0]]+' · ':'')+(+a.id.split('-')[1]+1),"beginDrill('seq',"+i+")",deck.errors[a.id]?'badnum':deck.done[a.id]?'goodnum':'')).join('')}</div></details>`:'<div class="tip">这组暂时没有题目，可以换一个年份或分类。</div>'}
+ <small>点选即批改，多选需提交。做错自动收录，再答对移出待练，保留累计错误次数。主观题看解析后自评。争议题不计对错。进度仅保存在本浏览器。</small></article>`,4)
+}
+function beginDrill(order,pos=0){
+ let group=selectedQuestions()
+ if(order==='mix')group=group.filter(a=>a.k&&!a.dispute)
+ if(order!=='seq'){
+ for(let i=group.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[group[i],group[j]]=[group[j],group[i]]}
+ if(order==='mix')group=group.sort((a,b)=>Number(!!deck.done[a.id])-Number(!!deck.done[b.id])).slice(0,10)
+ }
+ if(!group.length)return drillMenu()
+ deck.session={ids:group.map(a=>a.id),pos,res:{}}
+ drillQuestion()
+}
+function drillQuestion(){
+ const run=deck.session
+ if(!run)return drillMenu()
+ const a=dcur=lookup[run.ids[run.pos]],id=a.id,[i,j]=id.split('-').map(Number),[body,...opts]=a.t.split('|'),multi=a.kind==='多选'
+ choice='';locked=false
+ let source=i>8?'学生回忆 · 题干或选项按主题补编':i===4?'本卷缺配套答案 · 依据原理推导':i===6?'原卷部分有答案 · 其余按原理推导':i<6?'合订本转录 · 可对照扫描页':'补充卷文字整理'
+ let prev=run.res[id]
+ page(`<article class="dm" id="currentD"><div class="line">${B('题库','drillMenu()')}<small>本轮 ${run.pos+1} / ${run.ids.length}</small>${B(deck.flags[id]?'已收藏':'收藏','toggleFlag(this)','','flagD')}</div>
+ <progress value="${run.pos+1}" max="${run.ids.length}"></progress>
+ <div class="line"><small>${label(a)}</small><b>${a.kind}${a.dispute?' · 有争议':''}</b></div>
+ <div class="stem">${esc(body)}</div>
+ ${opts.length?opts.map(v=>B('<b>'+v[0]+'</b><span>'+esc(v.slice(1))+'</span>',"answerD('"+v[0]+"')",'answerD','letter'+v[0])).join('')+(multi?go('提交多选','finishD()','submitD'):''):'<textarea id="dText" placeholder="先写关键词或自己口述，再看参考答案" oninput="deck.drafts[dcur.id]=this.value;save()"></textarea>'+go('查看答题思路','finishD()','showD')}
+ <div id="commentD" aria-live="polite"></div>
+ <div id="moveD" class="line">${run.pos?B('上一题','moveD(-1)'):'<span></span>'}${B('暂时跳过','moveD(1)')}</div>
+ <small>${source}${deck.history[id]?'　累计错 '+deck.history[id]+' 次':''}</small>
+ ${a.z.length?'<details ontoggle="if(this.open)originalD(this)"><summary>核对原卷 · 第 '+a.z[0][0]+' 页</summary><div></div></details>':''}
+ </article>`,4)
+ if($('#dText'))$('#dText').value=deck.drafts[id]||''
+ if(prev){choice=prev.val;finishD(true)}
+}
+function toggleFlag(b){let id=dcur.id;deck.flags[id]=!deck.flags[id];b.textContent=deck.flags[id]?'已收藏':'收藏';save()}
+async function originalD(box){
+ let area=box.querySelector('div');if(area.childElementCount)return
+ const a=dcur
+ try{for(let [pg,l,y,end] of a.z){
+ const src=URL.createObjectURL(new Blob([await unlock(P[pg-1])],{type:'image/jpeg'}))
+ let img=new Image();img.src=src;await img.decode();URL.revokeObjectURL(src)
+ let c=document.createElement('canvas');c.width=img.width-l;c.height=end-y
+ c.getContext('2d').drawImage(img,-l,-y);c.onclick=()=>c.classList.toggle('magnify');area.appendChild(c)
+ }}catch{area.textContent='请联网后再展开原图。'}
+}
+function answerD(c){
+ if(locked)return
+ if(dcur.kind==='多选'){
+ choice=choice.includes(c)?choice.replace(c,''):[...choice,c].sort().join('')
+ $('#letter'+c).classList.toggle('on',choice.includes(c));$('#letter'+c).setAttribute('aria-pressed',String(choice.includes(c)))
+ $('#submitD').textContent=choice?'提交 '+choice:'请选择至少一项'
+ }else{choice=c;finishD()}
+}
+function recordD(ok){
+ const a=dcur,id=a.id
+ deck.done[id]=true
+ deck.session.res[id]={val:choice,ok}
+ if(ok===false)addWrong(id,choice)
+ if(ok===true){delete deck.errors[id];let [i,j]=id.split('-').map(Number);if(i<6&&s.papers[i].report)s.papers[i].report=s.papers[i].report.filter(n=>n!==j+1)}
+ save()
+}
+function finishD(replay=false){
+ if(locked)return
+ const a=dcur,id=a.id,sub=['简答','材料'].includes(a.kind)
+ if(!sub&&!choice){$('#submitD').textContent='请先选择答案';return}
+ locked=true
+ const ok=replay?deck.session.res[id].ok:a.dispute||sub?null:choice===a.k
+ if(!replay&&!sub)recordD(ok)
+ document.querySelectorAll('.answerD').forEach(b=>{
+ let c=b.id.slice(-1);b.disabled=true;b.classList.remove('on')
+ if(a.k.includes(c))b.classList.add(a.dispute?'pending':'yesD')
+ if(choice.includes(c)){if(!a.dispute&&!a.k.includes(c))b.classList.add('noD');b.querySelector('b').textContent=c+' ✓'}
+ })
+ if($('#submitD'))$('#submitD').hidden=true
+ if($('#showD'))$('#showD').hidden=true
+ const title=sub?'参考思路':a.dispute?'不计分 · '+(a.k?'参考 '+a.k:'选项不严谨')+(a.original?'　原标 '+a.original:''):ok?'答对了 · '+a.k:'已进错题本 · 选了 '+choice+'，应选 '+a.k
+ $('#commentD').innerHTML=`<div class="${ok===true?'right':ok===false?'wrong':'note'}"><b>${title}</b><div class="whyD">${esc(a.y)}</div></div>`
+ if(sub&&!replay)$('#moveD').innerHTML=B('没答全，加入错题','selfD(false)','','noSelf')+go('能独立答出','selfD(true)','okSelf')
+ else afterD()
+ if(!replay)$('#commentD').scrollIntoView({block:'nearest'})
+}
+function selfD(ok){if(deck.session.res[dcur.id])return;recordD(ok);afterD()}
+function afterD(){
+ const run=deck.session
+ $('#moveD').innerHTML=(run.pos?B('上一题','moveD(-1)'):'<span></span>')+go(run.pos===run.ids.length-1?'看本轮结果':'下一题','moveD(1)','nextD')
+ if(deck.errors[dcur.id])$('#commentD').innerHTML+=B('立即重试','retryD()')
+}
+function retryD(){delete deck.session.res[dcur.id];drillQuestion()}
+function moveD(n){
+ const run=deck.session
+ if(run.pos+n<run.ids.length){run.pos=Math.max(0,run.pos+n);return drillQuestion()}
+ const missed=run.ids.filter(id=>!run.res[id]),results=Object.values(run.res)
+ let failed=run.ids.filter(id=>run.res[id]?.ok===false)
+ const repeat=(v)=>{run.ids=v;run.res={};run.pos=0;drillQuestion()}
+ const buttons=`<div class="flex">${failed.length?go('重做本轮错题','againBad()'):''}${missed.length?B('补做跳过的题','againSkip()'):''}${B('回题库','drillMenu()')}</div>`
+ window.againBad=()=>{deck.session=run;repeat(failed)}
+ window.againSkip=()=>{deck.session=run;repeat(missed)}
+ deck.session=null
+ page(`<article><h2>本轮完成 ${results.length} / ${run.ids.length}</h2><div class="tip">答对或自评通过 ${results.filter(x=>x.ok===true).length}　待重练 ${failed.length}　争议 ${results.filter(x=>x.ok===null).length}　跳过 ${missed.length}</div>${buttons}</article>`,4)
+}
+
+function topicNotes(a){
+ const rules=[[/劳动力价值|劳动力商品|劳动能力/,0],[/周转|产业资本|职能形式/,4],[/劳动二重|具体劳动|抽象劳动/,2],[/剩余价值|可变资本|不变资本/,3],[/价格|必要劳动时间|生产率|价值规律/,5],[/使用价值|商品二因素/,1],[/感性认识|理性认识/,10],[/检验.*真理|检验标准/,9],[/实践.*(特征|物质活动|主体|客体)/,7],[/实践.*认识|认识.*实践/,8],[/物质范畴|客观实在|列宁.*物质/,11],[/主观能动性|意识.*能动/,12],[/扬弃|辩证否定/,13],[/主要矛盾|矛盾.*方面|特殊性|两点论/,14],[/质量互变|量变|质变/,15],[/群众|英雄人物/,16],[/社会意识|文化的作用/,17],[/生产关系|经济基础|上层建筑/,18],[/科学技术/,19],[/联系的|普遍联系/,6],[/鲜明特征|两大发现/,20]]
+ const match=rules.find(([re])=>re.test(a.y))
+ if(!match)return ''
+ const x=L[match[1]]
+ return det('再看个例子 · '+x[3],'<p>'+x[2]+'</p>'+list(x[4]))
+}
+
+
 home()</script></html>
